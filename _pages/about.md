@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Lecturer in Computer Science and Data Science | Prospective PhD Candidate
+subtitle: Lecturer in Data Science | Prospective PhD Candidate
 profile:
   align: right
   image: profile_photo.jpeg
@@ -23,18 +23,16 @@ latest_posts:
 ## <i class="fa-solid fa-user-graduate homepage-heading-icon" aria-hidden="true"></i> About Me
 
 <div class="homepage-about-intro" markdown="1">
-I am a Lecturer in Computer Science and Data Science at American International University-Bangladesh (AIUB) (<a href="https://www.aiub.edu/faculty-list/faculty-profile?q=mdkamrul.islam#mdkamrul.islam@aiub.edu">Faculty Profile</a>), with a research interest in building intelligent and reliable AI systems.
+I am a Lecturer in the Department of Data Science at American International University-Bangladesh (AIUB) (<a href="https://www.aiub.edu/faculty-list/faculty-profile?q=mdkamrul.islam#mdkamrul.islam@aiub.edu">Faculty Profile</a>), with a research interest in building intelligent and reliable AI systems.
 <p>
-  I completed the <a href="https://bdma.ulb.ac.be/">Erasmus Mundus Joint Master
-  Degree in Big Data Management and Analytics (BDMA)</a> and earned a
-  Bachelor of Engineering in Software Engineering from
-  <a href="https://sw.scu.edu.cn/e_rjxy/info/1167/1064.htm">Sichuan University</a>.
+  I completed the <a href="https://bdma.ulb.ac.be/">Erasmus Mundus Joint Master’s Degree in Big Data Management and Analytics (BDMA)</a> through Université libre de Bruxelles (ULB), Universitat Politècnica de Catalunya (UPC), and CentraleSupélec. I also hold a Bachelor of Engineering in Software Engineering from <a href="https://sw.scu.edu.cn/e_rjxy/info/1167/1064.htm">Sichuan University</a>, China.
 </p>
 <p>
-  As part of my master's thesis, I worked as a Research Engineer Intern at the
-  Université Paris-Est Créteil in collaboration with
-  <a href="https://list.cea.fr/en/">CEA-LIST</a>, under the supervision of <a href="https://www.researchgate.net/profile/Tiphaine-Henry">Dr. Tiphaine Henry</a>. My research has taken me from deep learning for medical image analysis and
-  geometric deep learning to exploring how large language models (LLMs) and retrieval-augmented generation (RAG) can extract security requirements and automate security annotation generation for business process models.
+As part of my master's thesis, I worked as a Research Engineer Intern at the
+Université Paris-Est Créteil in collaboration with
+<a href="https://list.cea.fr/en/">CEA-LIST</a>, under the supervision of <a href="https://www.researchgate.net/profile/Tiphaine-Henry">Dr. Tiphaine Henry</a>. My research has taken me from deep learning for medical image analysis and
+geometric deep learning to exploring how large language models (LLMs) and retrieval-augmented generation (RAG) can extract security requirements and automate security annotation generation for business process models.
+
 </p>
 <p>
   My research interests lie in natural language processing, foundation models, knowledge retrieval and generation, with a growing interest in Agentic AI. I am currently exploring how agentic AI can support information security policy analysis and business process modeling. My previous work includes knowledge graphs, large language models, and retrieval-augmented generation.
@@ -56,7 +54,7 @@ I am a Lecturer in Computer Science and Data Science at American International U
 
 My research experience includes work across language models, information retrieval, and deep learning:
 
-- **Master's Thesis:** _A Hybrid LLM-Based Framework for Automated Security Annotation Generation in Business Process Models_, published as a book chapter in the proceedings of the **24th International Conference on Business Process Management (BPM 2026)**, as part of the _BPM Forum_. [[Book Chapter]](https://link.springer.com/chapter/10.1007/978-3-032-37877-4_10) • [[arXiv Preprint]](https://arxiv.org/abs/2608.14370)
+- **Master's Thesis:** _A Hybrid LLM-Based Framework for Automated Security Annotation Generation in Business Process Models_, published in the the **24th International Conference on Business Process Management [(BPM 2026)](https://link.springer.com/chapter/10.1007/978-3-032-37877-4_10)** • [[Preprint]](https://arxiv.org/abs/2608.14370)
 - **Graduate Research Assistant:** _Unsupervised Chest X-ray Clustering with Group Equivariant Convolutions_. Explored unsupervised chest X-ray clustering using group-equivariant CNNs. The work was presented at the [Recent Advances in Machine Learning for Healthcare (RAMH 2026)](https://inria.hal.science/hal-05789640) workshop and included in its [[Workshop Booklet]](https://inria.hal.science/hal-05789640/file/ramh2026_booklet.pdf) • [[View project]]({{ '/research-work/15_bdrp_geometric_deep_learning/' | relative_url }}).
 - **Undergraduate Thesis:** Designed and trained CNN architectures for multi-class tumor classification from brain MRI scans, with a focus on preprocessing, evaluation metrics, and robustness. See project: [Brain Tumor Detection and Classification Using Convolutional Neural Networks]({{ '/research-work/16_brain_tumor_cnn/' | relative_url }}).
 
@@ -69,7 +67,7 @@ My research experience includes work across language models, information retriev
     </div>
     <div class="homepage-experience-timeline" aria-labelledby="experience-heading">
       <article class="homepage-timeline-entry">
-        <h3>Research Collaborations (Remote)</h3>
+        <h3>Research Assistant (Remote)</h3>
         <p class="homepage-experience-meta">University of Bergamo<br>Bergamo, Italy</p>
         <time>Oct 2026 – Present</time>
       </article>
@@ -141,7 +139,7 @@ My research experience includes work across language models, information retriev
       </div>
     </section>
 
-    <section class="homepage-service-card" aria-labelledby="service-heading">
+    <!-- <section class="homepage-service-card" aria-labelledby="service-heading">
       <div class="homepage-section-heading homepage-section-heading-plain">
         <h2 id="service-heading">Service</h2>
       </div>
@@ -149,7 +147,7 @@ My research experience includes work across language models, information retriev
         <h3>Peer Reviewer</h3>
         <p>4th International Conference on Computing Advancements (ICCA 2026)</p>
       </div>
-    </section>
+    </section> -->
 
   </div>
 </section>
